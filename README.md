@@ -48,7 +48,7 @@ This allows businesses to:
 
 ### Streamlit Application
 
-[Live Demo](YOUR_STREAMLIT_LINK_HERE)
+[Live Demo]https://churnwebapp-2djmyep3akodirxkop5uvd.streamlit.app/
 
 ---
 
